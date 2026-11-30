@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+<meta charset="utf-8">
+<title>Checkout</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<nav>
+    <a href="index.html">Home</a>
+    <a href="menu.html">Menu</a>
+    <a href="cart.html">Cart</a>
+    <a href="checkout.html">Checkout</a>
+    <a href="about.html">About Us</a>
+    <a href="hours.html">Hours</a>
+    <a href="contact.html">Contact</a>
+</nav>
+
+<div style="background-color:#ffd1dc; padding:30px;">
+
+    <h1>🛒 Checkout 🧁</h1>
+
+    <p>Complete Your Sweet Treats Bakery Order</p>
+
+</div>
+
+<div class="product">
+
+    <h2>👤 Customer Information</h2>
+
+    <p>Customer Name</p>
+    <input type="text" id="customerName">
+
+    <br><br>
+
+    <p>Phone Number</p>
+    <input type="text" id="phone">
+
+</div>
+
+<div class="product">
+
+    <h2>🚗 Pickup Method</h2>
+
+    <select id="pickupMethod">
+        <option>In-Store Pickup</option>
+        <option>Drive-Thru Pickup</option>
+    </select>
+
+</div>
+
+<div class="product">
+
+    <h2>📝 Special Instructions</h2>
+
+    <textarea rows="4" cols="40"
+    placeholder="Ex: Happy Birthday message, extra frosting, no nuts"></textarea>
+
+</div>
+
+<div class="product">
+
+    <h2>📋 Order Summary</h2>
+
+    <div id="orderSummary">
+        <p>No items added yet.</p>
+    </div>
+
+</div>
+
+<div class="product">
+
+    <h2>✅ Ready to Order?</h2>
+
+    <a href="receipt.html">
+        <button>Place Order</button>
+    </a>
+
+</div>
+
+<footer>
+    Sweet Treats Bakery © 2026 🩷
+</footer>
+
+<script>
+
+let items =
+    JSON.parse(localStorage.getItem("cartItems")) || [];
+
+let summary = "";
+
+for (let i = 0; i < items.length; i++) {
+
+    summary += "<p>🍪 " + items[i] + "</p>";
+
+}
+
+if (items.length === 0) {
+
+    summary = "<p>No items added yet.</p>";
+
+}
+
+document.getElementById("orderSummary").innerHTML =
+summary;
+
+</script>
+
+</body>
+
+</html>

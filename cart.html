@@ -1,0 +1,165 @@
+
+<!DOCTYPE html>
+<html>
+
+<head>
+<meta charset="utf-8">
+<title>Shopping Cart</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<nav>
+    <a href="index.html">Home</a>
+    <a href="menu.html">Menu</a>
+    <a href="cart.html">Cart</a>
+    <a href="checkout.html">Checkout</a>
+    <a href="about.html">About Us</a>
+    <a href="hours.html">Hours</a>
+    <a href="contact.html">Contact</a>
+</nav>
+
+<div style="background-color:#ffd1dc; padding:30px;">
+
+    <h1>🛒 Shopping Cart 🧁</h1>
+
+    <p>Review Your Order Before Checkout</p>
+
+</div>
+
+<div class="product">
+
+    <h2>🍪 Items In Your Cart</h2>
+
+    <div id="cartSummary"></div>
+
+    <p id="itemCount"></p>
+
+    <button id="clearButton" onclick="clearCart()">
+        Clear Cart
+    </button>
+
+</div>
+
+<div class="product">
+
+    <h2>✅ Ready to Checkout?</h2>
+
+    <button onclick="window.location.href='menu.html'">
+        Continue Shopping
+    </button>
+
+    <button id="checkoutButton" onclick="goToCheckout()">
+        Proceed to Checkout
+    </button>
+
+</div>
+
+<footer>
+    Sweet Treats Bakery © 2026 🩷
+</footer>
+
+<script>
+
+let items = [];
+
+// Display all items in the shopping cart
+
+function showCart() {
+
+    items =
+        JSON.parse(localStorage.getItem("cartItems")) || [];
+
+    let summary = "";
+
+    for (let i = 0; i < items.length; i++) {
+
+        summary +=
+            "<div class='cart-item'>" +
+            "<span>🍪 " + items[i] + "</span>" +
+            "<button class='remove-button' onclick='removeItem(" + i + ")'>" +
+            "Remove" +
+            "</button>" +
+            "</div>";
+
+    }
+
+    if (items.length === 0) {
+
+        summary = "<p>Your cart is empty.</p>";
+
+    }
+
+    document.getElementById("cartSummary").innerHTML = summary;
+
+    document.getElementById("itemCount").innerHTML =
+        "Total Items: " + items.length;
+
+    document.getElementById("checkoutButton").disabled =
+        items.length === 0;
+
+    document.getElementById("clearButton").disabled =
+        items.length === 0;
+
+}
+
+// Remove an individual item
+
+function removeItem(itemNumber) {
+
+    items.splice(itemNumber, 1);
+
+    localStorage.setItem(
+        "cartItems",
+        JSON.stringify(items)
+    );
+
+    showCart();
+
+}
+
+// Clear all items from the shopping cart
+
+function clearCart() {
+
+    if (confirm("Are you sure you want to clear your shopping cart?")) {
+
+        items = [];
+
+        localStorage.removeItem("cartItems");
+
+        showCart();
+
+    }
+
+}
+
+// Proceed to checkout
+
+function goToCheckout() {
+
+    if (items.length > 0) {
+
+        window.location.href = "checkout.html";
+
+    } else {
+
+        alert("Your shopping cart is empty!");
+
+    }
+
+}
+
+// Refresh the cart when the page loads
+
+showCart();
+
+// Refresh the cart when returning from checkout
+
+window.addEventListener("pageshow", showCart);
+
+</script>
+
+</body>
+</html>

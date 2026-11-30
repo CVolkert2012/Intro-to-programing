@@ -1,0 +1,125 @@
+@charset "utf-8";
+
+/* Page Background */
+body {
+    background-color: #fff0f5;
+    font-family: Arial, sans-serif;
+    text-align: center;
+    margin: 0;
+}
+
+/* Navigation Bar */
+nav {
+    background-color: #ff69b4;
+    padding: 15px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    margin: 15px;
+    font-size: 18px;
+}
+
+nav a:hover {
+    color: yellow;
+}
+
+/* Headings */
+h1 {
+    color: #d63384;
+}
+
+h2 {
+    color: #ff1493;
+}
+
+h3 {
+    color: #ff69b4;
+}
+
+/* Cards */
+.product {
+    border: none;
+    background-color: white;
+    margin: 20px auto;
+    padding: 20px;
+    width: 80%;
+    border-radius: 15px;
+    box-shadow: 0px 4px 10px lightgray;
+}
+
+/* Buttons */
+button {
+    background-color: #ff69b4;
+    color: white;
+    border: none;
+    padding: 10px 15px;
+    cursor: pointer;
+    border-radius: 10px;
+}
+
+button:hover {
+    background-color: #ff1493;
+}
+
+/* Input Boxes */
+input,
+select,
+textarea {
+    padding: 10px;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+}
+#products {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 20px;
+    padding: 20px;
+}
+
+.product {
+    background-color: white;
+    border: 2px solid #ffcce0;
+    border-radius: 15px;
+    padding: 15px;
+    text-align: center;
+    box-shadow: 0 4px 8px #00000015;
+}
+
+.product img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+.product h2 {
+    color: #d63384;
+    font-size: 20px;
+}
+
+.product button {
+    background-color: #ff69b4;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+.product button:hover {
+    background-color: #d63384;
+}
+/* Footer */
+footer {
+    background-color: #ff69b4;
+    color: white;
+    padding: 15px;
+    margin-top: 30px;
+}
+img {
+    border-radius: 15px;
+    box-shadow: 0px 4px 10px lightgray;
+}
