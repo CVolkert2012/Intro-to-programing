@@ -9,61 +9,61 @@ let products = [
         name: "Chocolate Chip Cookie",
         price: 2.50,
         stock: 20,
-		image: "images/cookie1.jpg"
+		image: "cookie1.jpg"
     },
     {
         name: "Cupcake",
         price: 3.50,
         stock: 15,
-		image: "images/cupcake1.jpg"
+		image: "cupcake1.jpg"
     },
     {
         name: "Brownie",
         price: 3.00,
         stock: 10,
-		image: "images/brownie1.jpg"
+		image: "brownie1.jpg"
     },
     {
         name: "Blueberry Muffin",
         price: 3.25,
         stock: 12,
-		image: "images/muffin1.jpg"
+		image: "muffin1.jpg"
     },
     {
         name: "Donut",
         price: 2.00,
         stock: 18,
-		image: "images/donut1.jpg"
+		image: "donut1.jpg"
     },
     {
         name: "Cinnamon Roll",
         price: 4.00,
         stock: 10,
-		image: "images/cinnamonroll1.jpg"
+		image: "cinnamonroll1.jpg"
     },
     {
         name: "Cheesecake Slice",
         price: 5.00,
         stock: 8,
-		image: "images/cheesecakeslice1.jpg"
+		image: "cheesecakeslice1.jpg"
     },
     {
         name: "Chocolate Croissant",
         price: 3.75,
         stock: 15,
-		image: "images/chocolatecroissant1.jpg"
+		image: "chocolatecroissant1.jpg"
     },
     {
         name: "Apple Turnover",
         price: 3.50,
         stock: 10,
-		image: "images/appleturnover1.jpg"
+		image: "appleturnover1.jpg"
     },
     {
         name: "Hot Chocolate",
         price: 2.75,
         stock: 25,
-		image: "images/hotchocolate1.jpg"
+		image: "hotchocolate1.jpg"
     }
 ];
 
